@@ -1,6 +1,6 @@
 # k-transfer-presign
 
-K0513 · 限时对象链接 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0513 · 限时对象链接 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 限时对象预签名 URL 构造与校验：强制有效期 1..604800 秒（7 天上限）、安全方法白名单与确定性签名生成。
 
@@ -11,7 +11,7 @@ K0513 · 限时对象链接 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import transfer_presign;`：
 
 ```sh
-k add kense-labs/k-transfer-presign --version "^0.1.0"
+k add kense-labs/k-transfer-presign --version "^0.1.1"
 k lock
 k audit
 ```
