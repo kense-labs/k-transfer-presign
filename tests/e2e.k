@@ -20,5 +20,12 @@ fn main() {
     var u2: u8[>..] = [];
     let r2 = transfer_presign::sign_url("GET", "my-bucket", "a/b.bin", "supersecretkey", 1000, 3600, u2);
     assert(r2.ok && r2.signature == r1.signature && u1[..] == u2[..]);
+    // diagnostic coverage
+    assert(transfer_presign::presign_diagnostic(0) == "ok");
+    assert(transfer_presign::presign_diagnostic(1) == "unsupported_presign_method");
+    assert(transfer_presign::presign_diagnostic(2) == "invalid_bucket_key_or_secret");
+    assert(transfer_presign::presign_diagnostic(3) == "invalid_expiry_duration");
+    assert(transfer_presign::presign_diagnostic(99) == "unknown_presign_error");
+    assert(transfer_presign::presign_diagnostic(-1) == "unknown_presign_error");
     print("E2E OK");
 }
