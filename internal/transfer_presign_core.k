@@ -1,4 +1,4 @@
-namespace core;
+namespace transfer_presign_core;
 import std;
 
 fn valid_bucket(b: const u8[:]) -> bool {
