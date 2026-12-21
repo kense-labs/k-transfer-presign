@@ -9,7 +9,7 @@ struct PresignResult {
     signature:  u64  = 0,
 }
 
-fn presign_diagnostic(rc: i64) -> const u8[:] {
+inline fn presign_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "unsupported_presign_method"; }
     if rc == 2 { return "invalid_bucket_key_or_secret"; }
@@ -17,7 +17,7 @@ fn presign_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_presign_error";
 }
 
-fn sign_url(
+inline fn sign_url(
     method:      const u8[:],
     bucket:      const u8[:],
     key:         const u8[:],
